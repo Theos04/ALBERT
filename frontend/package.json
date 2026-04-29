@@ -1,0 +1,46 @@
+{
+    "name": "whatsapp-bot-dashboard",
+    "version": "1.0.0",
+    "description": "WhatsApp Bot Dashboard Frontend",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "cap:init": "npx cap init whatsapp-bot-dashboard com.whatsappbot.dashboard --web-dir=dist",
+        "cap:add:android": "npx cap add android",
+        "cap:add:ios": "npx cap add ios",
+        "cap:sync": "npx cap sync",
+        "cap:copy": "npx cap copy",
+        "cap:update": "npx cap update",
+        "cap:open:android": "npx cap open android",
+        "cap:open:ios": "npx cap open ios",
+        "cap:open:web": "npx cap open web"
+    },
+    "dependencies": {
+        "@capacitor/app": "^5.0.6",
+        "@capacitor/cli": "^7.4.4",
+        "@capacitor/core": "^5.7.4",
+        "@capacitor/device": "^5.0.6",
+        "@capacitor/haptics": "^5.0.6",
+        "@capacitor/keyboard": "^5.0.7",
+        "@capacitor/splash-screen": "^5.0.7",
+        "@capacitor/status-bar": "^5.0.7",
+        "@capacitor/toast": "^5.0.6",
+        "@ionic/core": "^7.5.4",
+        "@ionic/vue": "^7.4.3",
+        "axios": "^1.6.2",
+        "chart.js": "^4.4.1",
+        "date-fns": "^3.0.0",
+        "pinia": "^2.1.7",
+        "vue": "^3.4.15",
+        "vue-chartjs": "^5.2.0",
+        "vue-router": "^4.2.5"
+    },
+    "devDependencies": {
+        "@types/node": "^20.10.5",
+        "@vitejs/plugin-vue": "^4.5.2",
+        "typescript": "^5.3.3",
+        "vite": "^5.0.5"
+    }
+}
